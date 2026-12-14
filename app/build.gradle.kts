@@ -1,15 +1,15 @@
 plugins {
     id("com.android.application")
-    id("[invalid URL]")
+    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
-    namespace = "[invalid URL]"
+    namespace = "com.shabbatmode.watch"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "[invalid URL]"
+        applicationId = "com.shabbatmode.watch"
         minSdk = 30
         targetSdk = 35
         versionCode = 1
