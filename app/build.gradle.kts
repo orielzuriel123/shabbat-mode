@@ -1,15 +1,15 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
+    id("[invalid URL]")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
-    namespace = "com.shabbatmode.watch"
+    namespace = "[invalid URL]"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.shabbatmode.watch"
+        applicationId = "[invalid URL]"
         minSdk = 30
         targetSdk = 35
         versionCode = 1
@@ -56,7 +56,7 @@ dependencies {
     implementation("androidx.wear:wear:1.4.0")
 
     // KosherJava Zmanim & Jewish Calendar (offline)
-    implementation("com.kosherjava:zmanim:3.1.0")
+    implementation("com.kosherjava:zmanim:2.5.0")
 
     // Location (used ONLY on demand before Shabbat)
     implementation("com.google.android.gms:play-services-location:21.3.0")
