@@ -47,10 +47,10 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.10.1")
 
     // Jetpack Compose for Wear OS (Material 3 + Foundation)
-    implementation("androidx.wear.compose:compose-material3:1.7.2")
-    implementation("androidx.wear.compose:compose-foundation:1.7.2")
-    implementation("androidx.wear.compose:compose-navigation:1.7.2")
-    implementation("androidx.wear.compose:compose-ui-tooling:1.7.2")
+    implementation("androidx.wear.compose:compose-material3:1.5.6")
+    implementation("androidx.wear.compose:compose-foundation:1.5.6")
+    implementation("androidx.wear.compose:compose-navigation:1.5.6")
+    implementation("androidx.wear.compose:compose-ui-tooling:1.5.6")
 
     // Wear OS core library (AmbientLifecycleObserver for Always-On Display)
     implementation("androidx.wear:wear:1.4.0")
