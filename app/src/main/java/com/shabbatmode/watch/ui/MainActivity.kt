@@ -165,7 +165,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 )
             }
 
-            // כרטיס זמני השבת הקרובה
             item {
                 Card(
                     onClick = {},
@@ -197,7 +196,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 }
             }
 
-            // כפתור כניסה מיידית למצב שבת
             item {
                 Button(
                     onClick = onLaunchShabbatMode,
@@ -208,7 +206,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 }
             }
 
-            // מתג תזמון אוטומטי
             item {
                 SwitchButton(
                     checked = config.autoScheduleEnabled,
@@ -243,7 +240,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 }
             }
 
-            // עדכון מיקום לפני שבת
             item {
                 Button(
                     onClick = {
@@ -281,7 +277,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 }
             }
 
-            // הנחיה חשובה למצב תיאטרון (Theater Mode)
             item {
                 Card(
                     onClick = {},
@@ -297,7 +292,7 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                         )
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(
-                            text = "החלק מטה והפעל "מצב תיאטרון" (Theater Mode) כדי להבטיח כיבוי מסך ומניעת התראות מערכת.",
+                            text = "החלק מטה והפעל 'מצב תיאטרון' (Theater Mode) כדי להבטיח כיבוי מסך ומניעת התראות מערכת.",
                             color = Color(0xFFDDDDDD),
                             fontSize = 11.sp
                         )
@@ -305,7 +300,6 @@ private fun SetupScreen(onLaunchShabbatMode: () -> Unit) {
                 }
             }
 
-            // סטטוס הרשאת WRITE_SECURE_SETTINGS (ADB)
             item {
                 Row(
                     modifier = Modifier
